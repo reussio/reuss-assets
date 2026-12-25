@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="name">
   <title id="name">Reuss One</title>
-  <path fill="#171717" d="M14 10H71C96 10 112 26 112 46C112 61 103 74 89 79.5L115 118H76.5V28L37 47V63.5L52 56.5V118H14Z"/>
+  <style>path{fill:#171717}@media (prefers-color-scheme:dark){path{fill:#fafafa}}</style>
+  <path d="M14 10H71C96 10 112 26 112 46C112 61 103 74 89 79.5L115 118H76.5V28L37 47V63.5L52 56.5V118H14Z"/>
 </svg>
